@@ -111,10 +111,8 @@ claude
 ## 삭제
 
 ```bash
-rm ~/.claude/hooks/translate-korean.sh
+./scripts/uninstall.sh
 ```
-
-그리고 `~/.claude/settings.json`에서 `UserPromptSubmit` hook을 삭제합니다.
 
 ## 벤치마크
 
